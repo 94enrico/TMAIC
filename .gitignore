@@ -1,0 +1,21 @@
+# Local R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Keep simulated records and reporting output out of source control
+checkpoints/
+results/
+output/
+*.rds
+*.rda
+*.RData
+*.csv
+*.tsv
+*.log
+*.pdf
+*.zip
+.DS_Store
+Thumbs.db
